@@ -4,11 +4,11 @@ I am a software developer and data engineering professional with a Bachelor's de
 
 ## Skills
 
-**Proficient:** Java, Linux/Bash, RDBMS/SQL, Agile/Scrum, Git
+**Proficient:** RDBMS/SQL, Python, Typescript/Javascript, ELT/ETL Pipelines, Data Modelling, Apache Airflow
 
-**Competent:** Donec, fermentum, Donec, fermentum, Donec
+**Competent:** Java, React, Data Visualization, dbt, Generative AI/RAG, Pandas/NumPy, R
 
-**Familiar:** Donec, fermentum, fermentum, fermentum, fermentum
+**Familiar:** Linux/Bash, Docker, Kubernetes, Playwright, Google Cloud Platform, AWS
 
 ## Jarvis Projects
 

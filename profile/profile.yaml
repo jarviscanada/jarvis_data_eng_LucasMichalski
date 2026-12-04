@@ -12,25 +12,29 @@ summary: I am a software developer and data engineering professional with a Bach
 skills:
   # At least 5 skills
   proficient:
-    - Java
-    - Linux/Bash
     - RDBMS/SQL
-    - Agile/Scrum
-    - Git
+    - Python
+    - Typescript/Javascript
+    - ELT/ETL Pipelines
+    - Data Modelling
+    - Apache Airflow
   # At least 5 skills
   competent:
-    - Donec
-    - fermentum
-    - Donec
-    - fermentum
-    - Donec
+    - Java
+    - React
+    - Data Visualization
+    - dbt
+    - Generative AI/RAG
+    - Pandas/NumPy
+    - R
   # At least 5 skills
   familiar:
-    - Donec
-    - fermentum
-    - fermentum
-    - fermentum
-    - fermentum
+    - Linux/Bash
+    - Docker
+    - Kubernetes
+    - Playwright
+    - Google Cloud Platform
+    - AWS
 
 # List of Jarvis projects
 jarvis_projects:

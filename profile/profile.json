@@ -62,25 +62,29 @@
   ],
   "skills": {
     "competent": [
-      "Donec",
-      "fermentum",
-      "Donec",
-      "fermentum",
-      "Donec"
+      "Java",
+      "React",
+      "Data Visualization",
+      "dbt",
+      "Generative AI/RAG",
+      "Pandas/NumPy",
+      "R"
     ],
     "familiar": [
-      "Donec",
-      "fermentum",
-      "fermentum",
-      "fermentum",
-      "fermentum"
+      "Linux/Bash",
+      "Docker",
+      "Kubernetes",
+      "Playwright",
+      "Google Cloud Platform",
+      "AWS"
     ],
     "proficient": [
-      "Java",
-      "Linux/Bash",
       "RDBMS/SQL",
-      "Agile/Scrum",
-      "Git"
+      "Python",
+      "Typescript/Javascript",
+      "ELT/ETL Pipelines",
+      "Data Modelling",
+      "Apache Airflow"
     ]
   },
   "summary": "I am a software developer and data engineering professional with a Bachelor's degree in Psychology from McMaster University and a Certificate in Data Analytics and Predictive Analysis from Toronto Metropolitan University. My academic background in research, statistics, and analytical thinking led me towards a career in technology, where I have worked across education, software consulting, and financial services, developing data pipelines, enterprise applications, database solutions, and system integrations. What excites me about the software industry is the opportunity to continuously learn and combine creative and analytical thinking to solve real-world problems. I am particularly passionate about data engineering, backend development, and understanding how complex systems work. I enjoy bringing structure to complex information, automating inefficient processes, and building reliable solutions that address meaningful business challenges."
