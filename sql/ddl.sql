@@ -16,7 +16,7 @@ CREATE TABLE IF NOT EXISTS cd.members (
 
 -- add self-referencing foreign key to cd.members
 -- NOTE: this can be included in the create table command
--- NOTE: included separately for practice purposes
+-- NOTE: included separately for clarity
 ALTER TABLE cd.members
 ADD CONSTRAINT members_recommendedby_fk
 FOREIGN KEY (recommendedby)
@@ -24,7 +24,7 @@ REFERENCES cd.members(memid)
 ON DELETE SET NULL;
 
 -- create facilities table
--- NOTE: facilities created before bookings for fk creation
+-- NOTE: facilities must be created before bookings for fk creation
 CREATE TABLE IF NOT EXISTS cd.facilities (
 	facid INTEGER NOT NULL,
 	"name" VARCHAR(100) NOT NULL,
