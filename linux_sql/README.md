@@ -31,7 +31,7 @@ bash scripts/psql_docker.sh start
 bash scripts/psql_docker.sh stop
 ```
 
-### 3. Creating Tables
+### 3. Creating Database and Tables
 Create the application database
 ```
 # Create the application database
