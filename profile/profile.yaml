@@ -5,7 +5,7 @@ github_repo_root_url: https://github.com/jarviscanada/jarvis_data_eng_LucasMicha
 
 # Introduce yourself, your academic and professional background.
 # What excites you about the software industry and your passion. At least 80 words
-summary: I am a software developer and data engineering professional with a Bachelor's degree in Psychology from McMaster University and a Certificate in Data Analytics and Predictive Analysis from Toronto Metropolitan University. My academic background in research, statistics, and analytical thinking led me towards a career in technology, where I have worked across education, software consulting, and financial services, developing data pipelines, enterprise applications, database solutions, and system integrations. What excites me about the software industry is the opportunity to continuously learn and combine creative and analytical thinking to solve real-world problems. I am particularly passionate about data engineering, backend development, and understanding how complex systems work. I enjoy bringing structure to complex information, automating inefficient processes, and building reliable solutions that address meaningful business challenges.
+summary: I have 10 years of experience in software development and data engineering, building reliable data pipelines, enterprise applications, and system integrations across education, consulting, and financial services. Working across different industries has taught me to recognize common technical problems while appreciating the differences in how businesses operate. I take an interest in understanding not only how systems work, but why they need to work a certain way. My goal is to bridge the gap between technical implementation and business requirements.
 
 # Group your skills by level.
 # Your skills can be anything software related (e.g. language, frameworks, methodologies, software, etc.).
@@ -20,12 +20,12 @@ skills:
     - Apache Airflow
   # At least 5 skills
   competent:
+    - Pandas/NumPy
     - Java
     - React
     - Data Visualization
     - dbt
     - Generative AI/RAG
-    - Pandas/NumPy
     - R
   # At least 5 skills
   familiar:
@@ -95,7 +95,12 @@ education:
     department: "Psychology, Neuroscience and Behaviour"
     awards_achievements: null
 
-others: []
+others:
+  - title: "Activities/Hobbies"
+    bullets:
+      - "Pick-up Basketball competitor"
+      - "Dungeons and Dragons enthusiast"
+      - "Cooking aficionado"
 
 ##Optional section
 #others:
