@@ -1,0 +1,119 @@
+# Preferred name (Characters only)
+name: "Lucas Michalski"
+# Your GitHub repo root URL
+github_repo_root_url: https://github.com/jarviscanada/jarvis_data_eng_LucasMichalski
+
+# Introduce yourself, your academic and professional background.
+# What excites you about the software industry and your passion. At least 80 words
+summary: I have 10 years of experience in software development and data engineering, building reliable data pipelines, enterprise applications, and system integrations across education, consulting, and financial services. Working across different industries has taught me to recognize common technical problems while appreciating the differences in how businesses operate. I take an interest in understanding not only how systems work, but why they need to work a certain way. My goal is to bridge the gap between technical implementation and business requirements.
+
+# Group your skills by level.
+# Your skills can be anything software related (e.g. language, frameworks, methodologies, software, etc.).
+skills:
+  # At least 5 skills
+  proficient:
+    - RDBMS/SQL
+    - Python
+    - Typescript/Javascript
+    - ELT/ETL Pipelines
+    - Data Modelling
+    - Apache Airflow
+  # At least 5 skills
+  competent:
+    - Pandas/NumPy
+    - Java
+    - React
+    - Data Visualization
+    - dbt
+    - Generative AI/RAG
+    - R
+  # At least 5 skills
+  familiar:
+    - Linux/Bash
+    - Docker
+    - Kubernetes
+    - Playwright
+    - Google Cloud Platform
+    - AWS
+
+# List of Jarvis projects
+jarvis_projects:
+  - name: "Cluster Monitor"
+    git_url: "/linux_sql"
+    # The project description allows hiring managers to understand your project and technologies you used(e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: Developed a Linux cluster monitoring application designed to collect, store, and analyze hardware specifications and resource utilization across Linux hosts. The application uses Bash scripts to collect system metrics, including CPU specifications, memory usage, and disk utilization, which are stored in a PostgreSQL database deployed using Docker. Data collection is automated through scheduled cron jobs, enabling continuous monitoring with minimal manual intervention. SQL queries are used to analyze resource consumption and identify potential infrastructure capacity issues.
+
+# List of personal or academic projects
+# Feel free to add more projects
+highlighted_projects:
+    #project name
+  - name: "Consultant Opportunity Matching RAG Application"
+    #URL is optional
+    git_url:
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: Developed a retrieval-augmented generation (RAG) based application to streamline consultant selection by analyzing client job postings and consultant resumes. The application retrieves relevant candidate experience and aligns it with client requirements, helping account managers identify suitable candidates for interviews.
+
+#List of professional experience
+#The job description allows hiring managers to understand your job and the technologies you used(e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
+#The description must be more than 25 words. If your experience is not software related, please focus on soft skills and achievements (e.g. team collaboration, problem-solving, improvements, communication).
+professional_experience:
+  #Write your Jarvis role as a professional experience rather than training.
+  - title: "Data Engineer"
+    company: "Jarvis"
+    duration: "2026-present"
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: "Develop data engineering and software solutions using Linux, Bash, SQL, PostgreSQL, Docker, and Git. Designed and implemented a Linux cluster monitoring application that automates the collection, storage, and analysis of system resource utilization. Apply Agile development practices, relational database design, containerization, and workflow automation to deliver reliable and maintainable solutions."
+
+  - title: "IT Consultant"
+    company: "Scotiabank (via FDM Group)"
+    duration: "2025-2026"
+    description: "Supported the High Value Payments Modernization project by analyzing enterprise payment systems, investigating data flows using SQL and T-SQL, and translating business and technical requirements into testing solutions. Developed automated end-to-end tests using Playwright, collaborated with cross-functional Agile teams, and contributed to requirements analysis, defect resolution, and technical onboarding."
+
+  - title: "Software Developer"
+    company: "Weavik Inc."
+    duration: "2022-2023"
+    description: "Developed data pipelines, REST APIs, and enterprise applications using Python, Apache Airflow, PostgreSQL, TypeScript, and NestJS. Led the development of an internal enterprise planning platform that integrated multiple business systems to support operational planning and reporting. Implemented SQL transformations, stored procedures, and triggers, developed Power BI dashboards, and reverse-engineered a legacy enterprise database containing over 4,000 tables."
+
+  - title: "Freelance Data Engineer and Software Developer"
+    company: "Lucas Michalski Consulting"
+    duration: "2018-2025"
+    description: "Delivered software development, database design, and technical consulting services to clients including the University of Toronto, George Brown College, Centennial College, and the Toronto Waterfront BIA. Developed data-driven applications, relational databases, automated validation workflows, and interactive educational platforms using Python, SQL, Oracle, TypeScript, and React. Collaborated directly with stakeholders to translate business requirements into practical technical solutions."
+
+#List of education
+education:
+  - school_name: "Toronto Metropolitan University"
+    duration: "2018-2020"
+    degree: "Certificate in Data Analytics and Predictive Analysis"
+    department: "The Chang School of Continuing Education"
+    awards_achievements:
+      - "Completed a capstone project predicting national suicide rates using World Development Indicators, leveraging R for statistical analysis, Python for data preparation, and Tableau for visualization."
+
+  - school_name: "McMaster University"
+    duration: "2010-2016"
+    degree: "Bachelor of Arts in Psychology"
+    department: "Psychology, Neuroscience and Behaviour"
+    awards_achievements: null
+
+others:
+  - title: "Activities/Hobbies"
+    bullets:
+      - "Pick-up Basketball competitor"
+      - "Dungeons and Dragons enthusiast"
+      - "Cooking aficionado"
+
+##Optional section
+#others:
+#    #category
+#  - title: "Certificates"
+#    #list of items
+#    bullets:
+#      - "Udacity Machine Learning (2019)"
+#  - title: "Awards"
+#    bullets:
+#      - "Winner"
+#  - title: "Activities/Hobbies"
+#    bullets:
+#      - "Basketball player"
+#      - "Dungeons and Dragons Dungeon Master"
+#      - "Volunteer, ABC Food bank: Ut enim ad minim veniam"
